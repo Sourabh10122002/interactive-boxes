@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  width: 350px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.title::before,
+.title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.title span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #FF6B82;
+  text-transform: uppercase;
+  margin: 0 10px;
+}
+
+
+.box {
+  position: relative;
+  border: 2px solid #eee;
+  margin: 15px 0;
+  padding: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.total{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.total span:first-child{
+    color: #FF6B82;
+}
+
+.box.active {
+  border-color: #FF6B82;
+  background: #fff5f9;
+  transform: scale(1.02);
+}
+
+.box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.box-header label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.box-header  input[type='radio']:after {
+        width: 15px;
+        height: 15px;
+        border-radius: 15px;
+        top: -4px;
+        left: -1px;
+        position: relative;
+        background-color: #d1d3d1;
+        content: '';
+        display: inline-block;
+        visibility: visible;
+        border: 2px solid white;
+        margin-right: 6px;
+    }
+
+    input[type='radio']:checked:after {
+        width: 15px;
+        height: 15px;
+        border-radius: 15px;
+        top: -4px;
+        left: -1px;
+        position: relative;
+        background-color: #FF6B82;
+        content: '';
+        display: inline-block;
+        visibility: visible;
+        border: 2px solid white;
+    }
+
+
+.box-content .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 0 16px;
+}
+
+.label-row {
+  display: grid;
+  grid-template-columns: 30px 1fr 1fr;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 30px 1fr 1fr;
+  align-items: center;
+  gap: 5px;
+}
+
+.row select {
+  padding: 5px;
+  font-size: 14px;
+}
+    
+.offer {
+  font-weight: bold;
+}
+
+.badge {
+  background: #FF6B82;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  margin-left: 6px;
+}
+
+.badge.popular {
+  background: #FF6B82;
+}
+
+.price {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.price s {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 12px;
+}
+
+.box-content {
+  display: none;
+  margin-top: 10px;
+}
+
+.box.active .box-content {
+  display: block;
+}
+
+.option {
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+select {
+  padding: 4px;
+}
+
+.add-to-cart {
+  width: 100%;
+  background: #FF6B82;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background: #fb5971;
+}
+
+.most-popular-tag {
+  position: absolute;
+  top: -12px;
+  right: 10px;
+  background: #FF6B82;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 2px;
+  font-weight: bold;
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Boxes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="title">
+            <span>YAY! It's BOGO</span>
+        </div>
+
+
+        <div class="box" data-box="1">
+            <div class="box-header">
+                <input type="radio" name="unit" id="unit1">
+                <label for="unit1">
+                    <span class="offer">1 Unit <span class="badge">10% Off</span></span>
+                    <span class="price">$10.00 USD <s>$24.00 USD</s></span>
+                </label>
+            </div>
+            <div class="box-content">
+                <div class="option">
+                    <label>Size:</label>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                </div>
+                <div class="option">
+                    <label>Colour:</label>
+                    <select>
+                        <option>Black</option>
+                        <option>White</option>
+                        <option>Red</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="box active" data-box="2">
+            <div class="most-popular-tag">MOST POPULAR</div>
+            <div class="box-header">
+                <input type="radio" name="unit" id="unit2" checked>
+                <label for="unit2">
+                    <span class="offer">2 Unit <span class="badge popular">20% Off</span></span>
+                    <span class="price">$18.00 USD <s>$24.00 USD</s></span>
+                </label>
+            </div>
+            <div class="box-content"><div class="grid">
+                <div class="label-row">
+                    <span>Size</span>
+                    <span>Colour</span>
+                </div>
+                <div class="row">
+                    <span>#1</span>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Black</option>
+                        <option>White</option>
+                        <option>Red</option>
+                    </select>
+                </div>
+                <div class="row">
+                    <span>#2</span>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Black</option>
+                        <option>White</option>
+                        <option>Red</option>
+                    </select>
+                </div>
+            </div></div>
+        </div>
+
+        <div class="box" data-box="3">
+            <div class="box-header">
+                <input type="radio" name="unit" id="unit3">
+                <label for="unit3">
+                    <span class="offer">3 Unit <span class="badge">30% Off</span></span>
+                    <span class="price">$24.00 USD <s>$24.00 USD</s></span>
+                </label>
+            </div>
+            <div class="box-content">
+                    <div class="grid">
+                        <div class="label-row">
+                            <span>Size</span>
+                            <span>Colour</span>
+                        </div>
+                        <div class="row">
+                            <span>#1</span>
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                            </select>
+                            <select>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <span>#2</span>
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                            </select>
+                            <select>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                            </select>
+                        </div>
+                        <div class="row">
+                            <span>#3</span>
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                            </select>
+                            <select>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                            </select>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        <div class="total">
+            <span>Free Delivery</span>
+            <span>Total : $18.00 USD</span>
+        </div>
+        <button class="add-to-cart">+ Add to Cart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
